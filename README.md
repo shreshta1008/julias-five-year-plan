@@ -41,7 +41,9 @@ New York is its own map: one Brooklyn city block with four streets around it and
 - **Cutscenes:** subtitled, no voice acting. Click or press Space to advance a line, Esc to skip.
 
 ## Controls
-WASD or the arrow keys move Julia. Hold Shift to run. Drag to look around and scroll to zoom. Press E to talk or enter, P for the phone, Q to ditch a mission, U (or "I'm stuck" on the phone) to get back in the open if you are ever wedged, Esc to leave. On touch screens, drag the left side to walk and the right side to look.
+WASD or the arrow keys move Julia. Hold Shift to run. Drag to look around and scroll to zoom. Press E to talk or enter, P for the phone, Q to ditch a mission, U (or "I'm stuck" on the phone) to get back in the open if you are ever wedged, Esc to leave. 
+
+**On a phone or tablet:** drag the round stick (bottom left) to walk, and push it all the way to run. Drag the right side to look around, and pinch there to zoom. Tap the pink button to talk or go in. Tap the mission card to shrink it. Quitting a mission takes two taps. It works upright or sideways. Phones load smaller pictures (`assets/texm`) and start on medium graphics; change that in Phone › Settings. Phone support was tested in a phone-size browser window, not on a real phone. A phone needs the web link: `localhost` only works on the computer running the game.
 
 ## Edit the story
 All story content is in `data/*.json`: `saga.json` (episodes, parties, routes, endings), `cutscenes.json` (subtitled dialogue) and the place data. You can change those files without touching the engine (`js/story.js`, `js/world.js`).
