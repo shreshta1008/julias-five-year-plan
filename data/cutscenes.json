@@ -93,22 +93,7 @@
     ]
    },
    {
-    "shot": "capToss",
-    "gown": true,
-    "subs": [
-     [
-      "",
-      "Through the gate, one last time as a student."
-     ],
-     [
-      "Julia",
-      "Okay. Here goes."
-     ]
-    ]
-   },
-   {
     "shot": "capSky",
-    "gown": true,
     "subs": [
      [
       "",
@@ -130,19 +115,15 @@
   "time": 0.5,
   "shots": [
    {
-    "shot": "takeoff",
+    "shot": "lotCrane",
     "subs": [
      [
       "",
-      "June 2028. A flight back to Los Angeles."
+      "The Palmview lot. Same gate, new badge."
      ],
      [
       "Julia (thinking)",
       "Bianca said come find me on Stage 8. So I will."
-     ],
-     [
-      "",
-      "Five hours, one window seat."
      ]
     ]
    }
@@ -156,23 +137,6 @@
   "time": 0.5,
   "shots": [
    {
-    "shot": "takeoff",
-    "subs": [
-     [
-      "",
-      "June 2028. A morning flight to New York."
-     ],
-     [
-      "Julia (thinking)",
-      "Brooklyn. Pick up my OPT card first, then the job."
-     ],
-     [
-      "",
-      "An hour in the air, one window seat."
-     ]
-    ]
-   },
-   {
     "shot": "nyArrive",
     "subs": [
      [
@@ -181,7 +145,7 @@
      ],
      [
       "Julia (thinking)",
-      "Home for now. The office is the glass tower around the corner."
+      "Pick up my OPT card first, then the job. The office is the glass tower around the corner."
      ]
     ]
    }
