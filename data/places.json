@@ -1,0 +1,38 @@
+{
+ "_note": "Everyday places on the lot and the boulevard. These are game activities: effects and prices are invented for play. once: month or quarter limits how often an activity appears.",
+ "places": {
+  "TAQUERIA": {"area": "Sunset Blvd", "sub": "Cheap, fast, open late.", "acts": [
+   {"t": "Grab tacos to go", "r": "Fuel for the next block.", "cost": 0, "eff": {"energy": 10, "money": -11}, "once": "month"},
+   {"t": "Dinner with a friend from the lot", "r": "You trade stories about bad call sheets and good bosses.", "cost": 1, "eff": {"social": 10, "mood": 4, "money": -18}}]},
+  "BOOKSHOP": {"area": "Sunset Blvd", "sub": "Scripts, screenwriting, film history.", "acts": [
+   {"t": "Read a chapter on how TV development works", "r": "Coverage, notes, tracking boards. Path A is a reading job as much as a people job.", "cost": 1, "eff": {"hustle": 1, "mood": 2}},
+   {"t": "Buy a Japanese workbook", "r": "Small, cheap, and in your bag every day.", "cost": 0, "eff": {"mood": 3, "money": -18}, "once": "quarter"}]},
+  "YOGA STUDIO": {"area": "Sunset Blvd", "sub": "A quiet room on a loud street.", "acts": [
+   {"t": "Take a class", "r": "An hour where nothing is urgent.", "cost": 1, "eff": {"energy": 12, "mood": 8, "money": -20}},
+   {"t": "Ten minutes of stretching", "r": "Short, but it counts.", "cost": 0, "eff": {"mood": 4}, "once": "month"}]},
+  "EDIT BAY": {"area": "Sunset Blvd", "sub": "Rented suites, late nights.", "acts": [
+   {"t": "Cut a 60-second sizzle of your shorts", "r": "Tight, specific, shareable. Your reel improves.", "cost": 1, "eff": {"reel": 1, "energy": -10}},
+   {"t": "Help a friend color their short", "r": "They owe you nothing. You help anyway.", "cost": 1, "eff": {"social": 6, "kind": 2, "energy": -5}}]},
+  "WARDROBE": {"area": "Lot", "sub": "Racks, fittings and continuity photos.", "acts": [
+   {"t": "Help with fittings", "r": "You learn how a department runs on lists.", "cost": 1, "eff": {"social": 6, "hustle": 1, "energy": -6}},
+   {"t": "Ask how department heads budget", "r": "Every rack has a number attached.", "cost": 1, "eff": {"msense": 1}}]},
+  "PROP SHOP": {"area": "Lot", "sub": "Everything an actor might pick up.", "acts": [
+   {"t": "Learn the prop budget sheet", "r": "Rentals, purchases, loss and damage. Money sense up.", "cost": 1, "eff": {"msense": 1}},
+   {"t": "Borrow props for your short", "r": "Signed out properly, returned on time.", "cost": 1, "eff": {"reel": 1, "social": 3}, "once": "quarter"}]},
+  "STAGE 5": {"area": "Lot", "sub": "Another show, a closed set.", "acts": [
+   {"t": "Shadow the 1st AD on another show", "r": "Different crew, same problems. You take notes.", "cost": 1, "eff": {"hustle": 1, "energy": -10}},
+   {"t": "Introduce yourself to the line producer", "r": "Short, specific, and you follow up by email.", "cost": 1, "eff": {"hustle": 1, "social": 4}, "once": "quarter"}]},
+  "COMMISSARY": {"area": "Lot", "sub": "Where every department eats.", "acts": [
+   {"t": "Lunch with the crew", "r": "Grips, editors, a writer's assistant. You leave with two names.", "cost": 1, "eff": {"social": 10, "hustle": 1, "money": -10}},
+   {"t": "Eat alone and scroll", "r": "Comparing yourself to peers on LinkedIn. That one is in quadrant 4 of your own Covey matrix.", "cost": 0, "eff": {"energy": 6, "mood": -3}}]}
+ },
+ "spots": {
+  "bench": {"name": "Bench under the water tower", "verb": "Sit and think", "reflect": true},
+  "take": {"name": "Backlot set", "verb": "Watch the take", "area": "Lot", "sub": "A crew shooting on the New York street.", "acts": [
+   {"t": "Watch a take from video village", "r": "Rehearsal, adjustments, rolling, cut. You time every setup in your head.", "cost": 1, "eff": {"reel": 1, "mood": 3}},
+   {"t": "Help the grips wrap cable", "r": "Over-under, the right way. Someone notices.", "cost": 1, "eff": {"social": 5, "hustle": 1, "energy": -8}}]},
+  "craft": {"name": "Craft services", "verb": "Grab a coffee", "area": "Lot", "sub": "Coffee, granola bars and gossip.", "acts": [
+   {"t": "Coffee and a granola bar", "r": "Free, and the coffee is almost good.", "cost": 0, "eff": {"energy": 6}, "once": "month"},
+   {"t": "Chat with the 2nd AD", "r": "You ask what they wish they'd known at 21. You write it down.", "cost": 0, "eff": {"social": 5, "hustle": 1}, "once": "month"}]}
+ }
+}

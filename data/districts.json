@@ -1,0 +1,82 @@
+[
+ {
+  "id": "kitchen",
+  "name": "Family kitchen",
+  "sub": "Phone call home",
+  "app": "Values and ethics",
+  "sec": "3. Values and ethics",
+  "x": 90,
+  "y": 210,
+  "c": "#ff8fc6"
+ },
+ {
+  "id": "theater",
+  "name": "Pitch theater",
+  "sub": "Paths A, B, C",
+  "app": "Vision and strategy",
+  "sec": "4. Vision and strategy",
+  "x": 420,
+  "y": 210,
+  "c": "#b04bff"
+ },
+ {
+  "id": "agency",
+  "name": "Talent agency",
+  "sub": "Resume and contacts",
+  "app": "Marketing",
+  "sec": "7. Marketing",
+  "x": 750,
+  "y": 210,
+  "c": "#ff5fa8"
+ },
+ {
+  "id": "stage",
+  "name": "Soundstage",
+  "sub": "Student film group",
+  "app": "Management and leadership",
+  "sec": "8. Management and leadership",
+  "x": 1080,
+  "y": 210,
+  "c": "#7d3cf0"
+ },
+ {
+  "id": "room",
+  "name": "Her room",
+  "sub": "The mirror",
+  "app": "Mindset",
+  "sec": "2. Mindset",
+  "x": 90,
+  "y": 610,
+  "c": "#c58bff"
+ },
+ {
+  "id": "planner",
+  "name": "Planner board",
+  "sub": "Covey matrix",
+  "app": "Task prioritization",
+  "sec": "9. Task prioritization",
+  "x": 420,
+  "y": 610,
+  "c": "#ff79b4"
+ },
+ {
+  "id": "rent",
+  "name": "Rent office",
+  "sub": "Budget",
+  "app": "Measurement and management",
+  "sec": "5. Measurement and management",
+  "x": 750,
+  "y": 610,
+  "c": "#9b5cff"
+ },
+ {
+  "id": "news",
+  "name": "Newsstand",
+  "sub": "Industry cycles",
+  "app": "Milestones and cycles",
+  "sec": "6. Milestones and cycles",
+  "x": 1080,
+  "y": 610,
+  "c": "#ff4f93"
+ }
+]

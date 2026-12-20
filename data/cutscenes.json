@@ -1,0 +1,399 @@
+{
+ "_note": "Subtitled story scenes. Each shot names a camera setup in world.js. A line is [speaker, text] or [speaker, text, conditions]. Conditions use the story engine's cond() keys (job, grad, japan, f:flag, with ! to negate). {rank}, {season}, {city}, {savings}, {target}, {path}, {company} are filled in from the save.",
+ "intro": {
+  "card": [
+   "Julia's Five-Year Plan",
+   "Season 1 · Call Sheet · June 2027"
+  ],
+  "time": 0.42,
+  "shots": [
+   {
+    "shot": "lotCrane",
+    "subs": [
+     [
+      "",
+      "Palmview Studios, a working lot on a stretch of Sunset Boulevard. (Fictional studio.)"
+     ]
+    ]
+   },
+   {
+    "shot": "gate",
+    "actor": "guard",
+    "subs": [
+     [
+      "Guard",
+      "Morning, Julia. Stage 8 called the gate for you twice."
+     ],
+     [
+      "Julia",
+      "Twice? Call time is seven."
+     ],
+     [
+      "Guard",
+      "Then you're late by their clock. Go."
+     ]
+    ]
+   },
+   {
+    "shot": "stage8",
+    "actor": "ad",
+    "subs": [
+     [
+      "1st AD",
+      "PA! Lock up the lane, we roll in five."
+     ],
+     [
+      "Julia",
+      "Copy. Locking it up."
+     ],
+     [
+      "Julia (thinking)",
+      "At school I'm Head of Production. On this lot I hold a walkie. That's fine. Everyone starts on a walkie."
+     ]
+    ]
+   },
+   {
+    "shot": "sunset",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Back from a semester in Japan. One summer on a real lot before senior year."
+     ],
+     [
+      "Julia (thinking)",
+      "Producer. Stories from Brazil, Japan and Mexico, on real screens. Today I just need the right person to notice."
+     ]
+    ]
+   }
+  ]
+ },
+ "s1_end": {
+  "card": [
+   "End of Season 1",
+   "Commencement · Brown University · May 2028"
+  ],
+  "time": 0.42,
+  "shots": [
+   {
+    "shot": "grad",
+    "gown": true,
+    "subs": [
+     [
+      "",
+      "Commencement, Brown University. Class of 2028."
+     ],
+     [
+      "Julia (thinking)",
+      "Four years. Japan, a lot in Los Angeles, and a summer that changed the plan."
+     ],
+     [
+      "Julia (thinking)",
+      "My OPT paperwork went in this spring. Now I get to enjoy today."
+     ]
+    ]
+   },
+   {
+    "shot": "capToss",
+    "gown": true,
+    "subs": [
+     [
+      "",
+      "Through the gate, one last time as a student."
+     ],
+     [
+      "Julia",
+      "Okay. Here goes."
+     ]
+    ]
+   },
+   {
+    "shot": "capSky",
+    "gown": true,
+    "subs": [
+     [
+      "",
+      "The cap goes up. Overhead, a plane crosses the sky."
+     ],
+     [
+      "Julia (thinking)",
+      "Next stop: the rest of it."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2_la": {
+  "card": [
+   "Season 2 · Los Angeles",
+   "June 2028"
+  ],
+  "time": 0.5,
+  "shots": [
+   {
+    "shot": "takeoff",
+    "subs": [
+     [
+      "",
+      "June 2028. A flight back to Los Angeles."
+     ],
+     [
+      "Julia (thinking)",
+      "Bianca said come find me on Stage 8. So I will."
+     ],
+     [
+      "",
+      "Five hours, one window seat."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2_ny": {
+  "card": [
+   "Season 2 · New York",
+   "June 2028"
+  ],
+  "time": 0.5,
+  "shots": [
+   {
+    "shot": "takeoff",
+    "subs": [
+     [
+      "",
+      "June 2028. A morning flight to New York."
+     ],
+     [
+      "Julia (thinking)",
+      "Brooklyn. Pick up my OPT card first, then the job."
+     ],
+     [
+      "",
+      "An hour in the air, one window seat."
+     ]
+    ]
+   },
+   {
+    "shot": "nyArrive",
+    "subs": [
+     [
+      "",
+      "Brooklyn. A brownstone on a tree-lined block."
+     ],
+     [
+      "Julia (thinking)",
+      "Home for now. The office is the glass tower around the corner."
+     ]
+    ]
+   }
+  ]
+ },
+ "s3_bk": {
+  "card": [
+   "Season 3 · The Venture",
+   "Brooklyn · 2029"
+  ],
+  "time": 0.35,
+  "shots": [
+   {
+    "shot": "blvd",
+    "subs": [
+     [
+      "",
+      "Brooklyn, 2029. Brownstones, steam stacks, yellow cabs."
+     ],
+     [
+      "Julia (thinking)",
+      "Home base. Now it's my name on the call sheet."
+     ]
+    ]
+   }
+  ]
+ },
+ "end_moon": {
+  "card": null,
+  "time": 0.2,
+  "shots": [
+   {
+    "shot": "gateOut",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Two summers ago I was carrying coffee across a lot in Los Angeles."
+     ]
+    ]
+   },
+   {
+    "shot": "blvd",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Now Moonwalk has a Brooklyn edition, and our first film opened it."
+     ],
+     [
+      "Julia (thinking)",
+      "Brooklyn is home base. LA for Bianca, the festival and the money meetings. Two cities, one plan."
+     ]
+    ]
+   },
+   {
+    "shot": "sunset",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Kind, loyal, inclusive. Still me. Just with a bigger call sheet."
+     ]
+    ]
+   }
+  ]
+ },
+ "end_bk": {
+  "card": null,
+  "time": 0.2,
+  "shots": [
+   {
+    "shot": "gateOut",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Two summers ago I was carrying coffee across a lot in Los Angeles."
+     ]
+    ]
+   },
+   {
+    "shot": "blvd",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Now there are four of us, a premiere behind us and a second script on the whiteboard."
+     ],
+     [
+      "Julia (thinking)",
+      "Brooklyn is home base. LA for the shoots and the money meetings. Two cities, one plan."
+     ]
+    ]
+   },
+   {
+    "shot": "sunset",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Kind, loyal, inclusive. Still me. Just with a bigger call sheet."
+     ]
+    ]
+   }
+  ]
+ },
+ "s4_open": {
+  "card": [
+   "Season 4 · The Fork",
+   "Brooklyn · January 2030"
+  ],
+  "time": 0.7,
+  "shots": [
+   {
+    "shot": "nyArrive",
+    "subs": [
+     [
+      "",
+      "Brooklyn, January 2030. The first snow."
+     ]
+    ]
+   },
+   {
+    "shot": "home",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Quarterly review. What I tried. What gave me energy. What's in the bank."
+     ],
+     [
+      "Julia (thinking)",
+      "{savings}. I wrote it down twice."
+     ],
+     [
+      "Brother (on speaker)",
+      "So is it a company now, or still a project?"
+     ],
+     [
+      "Julia",
+      "..."
+     ],
+     [
+      "Julia (thinking)",
+      "I don't have an answer. That's probably the answer to work on."
+     ]
+    ]
+   }
+  ]
+ },
+ "s4_end": {
+  "card": null,
+  "time": 0.02,
+  "shots": [
+   {
+    "shot": "window",
+    "subs": [
+     [
+      "",
+      "One thing learned. One thank-you sent. Two applications out."
+     ],
+     [
+      "Julia (thinking)",
+      "Kind, loyal, inclusive. And still here."
+     ],
+     [
+      "",
+      "End of Season 4."
+     ]
+    ]
+   }
+  ]
+ },
+ "s5_open": {
+  "card": [
+   "Season 5 · Greenlight",
+   "Brooklyn · January 2031"
+  ],
+  "time": 0.7,
+  "shots": [
+   {
+    "shot": "nyArrive",
+    "subs": [
+     [
+      "",
+      "New Year's Day, 2031. Same block, same snow."
+     ]
+    ]
+   },
+   {
+    "shot": "home",
+    "subs": [
+     [
+      "Julia (thinking)",
+      "Quarterly review. What I tried. What gave me energy. What's in the bank: {savings}."
+     ],
+     [
+      "{p1}",
+      "Can we do the part where we eat?"
+     ],
+     [
+      "{p3}",
+      "What's the one line for the year?"
+     ],
+     [
+      "Julia",
+      "The film isn't finished and nobody is paying for it."
+     ],
+     [
+      "{p2}",
+      "That's two lines."
+     ],
+     [
+      "Julia",
+      "We finish it ourselves."
+     ]
+    ]
+   }
+  ]
+ }
+}

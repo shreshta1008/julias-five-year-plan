@@ -1,0 +1,556 @@
+{
+  "note": "Missions wrap the plan's story beats. Lot jobs, their pay and their effects are invented for play. The lot is a game stand-in for Julia's student productions, internships and first job.",
+  "pts": {
+    "backlot": [
+      -44,
+      -76
+    ],
+    "tower": [
+      41,
+      -24
+    ],
+    "gate": [
+      0,
+      -13
+    ],
+    "lane": [
+      -44,
+      -40
+    ],
+    "trailers": [
+      46,
+      -60
+    ],
+    "corner": [
+      -50,
+      12.4
+    ],
+    "scout1": [
+      -44,
+      -29
+    ],
+    "scout2": [
+      -44,
+      -62
+    ],
+    "scout3": [
+      -44,
+      -92
+    ]
+  },
+  "story": {
+    "room": {
+      "title": "Mirror Check",
+      "who": "Julia",
+      "giver": "self",
+      "brief": [
+        [
+          "Julia (thinking)",
+          "Before I plan five years, I should know who's planning them."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "room",
+          "text": "Go home to Palm Court and look in the mirror",
+          "scene": true
+        }
+      ],
+      "outro": "Strengths, values, the stuff I avoid. Now I have something to build on."
+    },
+    "oge": {
+      "title": "The Clock Starts",
+      "who": "Production coordinator",
+      "giver": "planner",
+      "brief": [
+        [
+          "Production coordinator",
+          "Payroll needs your work authorization dates before summer hiring."
+        ],
+        [
+          "Julia",
+          "I don't know my pre-completion OPT date yet."
+        ],
+        [
+          "Production coordinator",
+          "Then that's your errand today. Find out."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "spot:craft",
+          "text": "Grab a coffee at craft services: it's going to be a forms day",
+          "say": [
+            [
+              "Julia (thinking)",
+              "Nine months of status before I can use OPT. I need the exact date."
+            ]
+          ]
+        },
+        {
+          "at": "agency",
+          "text": "Ask Brown's international office for the date (Talent agency)",
+          "scene": true
+        }
+      ],
+      "outro": "Knowing the date makes the internship search real instead of hopeful."
+    },
+    "pending": {
+      "title": "Text Back",
+      "who": "Julia",
+      "giver": "self",
+      "brief": [
+        [
+          "Julia (thinking)",
+          "A friend asked for help and I left them on read. Not who I want to be."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "kitchen",
+          "text": "Meet your friend at the Família café",
+          "scene": true
+        }
+      ],
+      "outro": "Kind, loyal, inclusive. The plan doesn't work if I stop being those."
+    },
+    "resume": {
+      "title": "Results, Not Adjectives",
+      "who": "Editor",
+      "giver": "f_edit_bay",
+      "brief": [
+        [
+          "Editor",
+          "Your reel's fine. Your resume says 'hard worker.' Everyone says that."
+        ],
+        [
+          "Julia",
+          "So what do I say?"
+        ],
+        [
+          "Editor",
+          "What you shipped. Numbers, credits, outcomes."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "stage",
+          "text": "Get your exact credit from the 1st AD at Stage 8",
+          "say": [
+            [
+              "1st AD",
+              "Set PA, 3 shoot days, locked the backlot lane. Write that."
+            ]
+          ]
+        },
+        {
+          "at": "agency",
+          "text": "Revise your resume (Talent agency)",
+          "scene": true
+        }
+      ],
+      "outro": "Results read louder than adjectives. Good."
+    },
+    "pitch": {
+      "title": "The Pitch",
+      "who": "Development executive",
+      "giver": "theater",
+      "brief": [
+        [
+          "Development executive",
+          "I've got ten minutes in the screening room. Pitch me where you're headed."
+        ],
+        [
+          "Julia (thinking)",
+          "TV development. Stories from Brazil, Japan and Mexico."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "pt:tower",
+          "text": "Walk it off under the water tower and rehearse",
+          "hold": 5,
+          "say": [
+            [
+              "Julia (thinking)",
+              "Main path A. Side bets B and C. Say it like I mean it."
+            ]
+          ]
+        },
+        {
+          "at": "theater",
+          "text": "Pitch your main path in the screening room",
+          "scene": true
+        }
+      ],
+      "outro": "Saying it out loud made it feel like a plan, not a wish."
+    },
+    "budget": {
+      "title": "Run the Numbers",
+      "who": "Leasing agent",
+      "giver": "rent",
+      "brief": [
+        [
+          "Leasing agent",
+          "Before you sign anything, you need move-in money. First month, deposit, fees."
+        ],
+        [
+          "Julia",
+          "New York or Los Angeles. Show me the math."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "news",
+          "text": "Pick up the rental listings at the newsstand",
+          "say": [
+            [
+              "Julia (thinking)",
+              "About $3,757 to move in in New York. About $3,470 in LA."
+            ]
+          ]
+        },
+        {
+          "at": "rent",
+          "text": "Run the budget and pick a city (Leasing office)",
+          "scene": true
+        }
+      ],
+      "outro": "A city with a number attached. That's a decision I can save toward."
+    },
+    "apps": {
+      "title": "Five Applications",
+      "who": "Julia",
+      "giver": "self",
+      "brief": [
+        [
+          "Julia (thinking)",
+          "Five internship applications to places that accept my work authorization."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "agency",
+          "text": "Apply to internships (Talent agency)",
+          "scene": true
+        }
+      ],
+      "outro": "Applications out. The rest is follow-up, two networking messages a month."
+    },
+    "covey": {
+      "title": "Six Months on a Whiteboard",
+      "who": "Production coordinator",
+      "giver": "planner",
+      "brief": [
+        [
+          "Production coordinator",
+          "Urgent versus important. Put the next six months on the board."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "planner",
+          "text": "Sort the next six months in the production office",
+          "scene": true
+        }
+      ],
+      "outro": "Important before urgent. Easy to say, hard to schedule."
+    },
+    "jobs": {
+      "title": "The Search",
+      "who": "Julia",
+      "giver": "self",
+      "brief": [
+        [
+          "Julia (thinking)",
+          "Graduated. OPT clock is running: 90 days of unemployment, total."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "agency",
+          "text": "Apply to five roles this month (Talent agency)",
+          "scene": true
+        }
+      ],
+      "outro": "Every application buys time on the clock."
+    },
+    "post": {
+      "title": "After Brown",
+      "who": "Agent's assistant",
+      "giver": "agency",
+      "brief": [
+        [
+          "Agent's assistant",
+          "Senior fall is when the good post-grad roles open. Don't wait for May."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "agency",
+          "text": "Apply to five post-graduation roles (Talent agency)",
+          "scene": true
+        }
+      ],
+      "outro": "The search starts before graduation, not after."
+    }
+  },
+  "jobs": [
+    {
+      "id": "coffee",
+      "title": "Coffee Run",
+      "who": "1st AD",
+      "giver": "stage",
+      "brief": [
+        [
+          "1st AD",
+          "Six oat lattes from craft services. Back before we reset."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "spot:craft",
+          "text": "Pick up the coffee order at craft services"
+        },
+        {
+          "at": "stage",
+          "text": "Deliver it to Stage 8",
+          "timer": 75
+        }
+      ],
+      "pay": 45,
+      "eff": {
+        "hustle": 1,
+        "social": 4
+      },
+      "tip": 15,
+      "outro": "Small job. The AD remembers who's fast."
+    },
+    {
+      "id": "lockup",
+      "title": "Lock It Up",
+      "who": "1st AD",
+      "giver": "stage",
+      "brief": [
+        [
+          "1st AD",
+          "We're rolling on the New York street. Lock the lane: nobody walks through."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "pt:lane",
+          "text": "Hold the backlot lane until the take is done",
+          "hold": 8,
+          "say": [
+            [
+              "1st AD",
+              "Rolling! ... And cut. Nice lock-up."
+            ]
+          ]
+        },
+        {
+          "at": "stage",
+          "text": "Check back in at Stage 8"
+        }
+      ],
+      "pay": 50,
+      "eff": {
+        "hustle": 1,
+        "reel": 1
+      },
+      "outro": "On set, being where you're needed is the whole job."
+    },
+    {
+      "id": "sides",
+      "title": "Sides Delivery",
+      "who": "Production coordinator",
+      "giver": "planner",
+      "brief": [
+        [
+          "Production coordinator",
+          "Tomorrow's sides for Stage 5. They're waiting on them."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "f_stage_5",
+          "text": "Deliver the sides to Stage 5",
+          "timer": 60
+        }
+      ],
+      "pay": 40,
+      "eff": {
+        "hustle": 1
+      },
+      "tip": 10,
+      "outro": "Sides delivered. Stage 5's 2nd AD learned my name."
+    },
+    {
+      "id": "wardrobe",
+      "title": "Wardrobe Emergency",
+      "who": "Costume supervisor",
+      "giver": "f_wardrobe",
+      "brief": [
+        [
+          "Costume supervisor",
+          "Lead's jacket split a seam. Run the backup to Stage 8. Now."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "stage",
+          "text": "Rush the jacket to Stage 8",
+          "timer": 55
+        }
+      ],
+      "pay": 45,
+      "eff": {
+        "hustle": 1,
+        "mood": 3
+      },
+      "tip": 15,
+      "outro": "Nobody on camera will ever know. That's the point."
+    },
+    {
+      "id": "prop",
+      "title": "Prop Hunt",
+      "who": "Prop master",
+      "giver": "f_prop_shop",
+      "brief": [
+        [
+          "Prop master",
+          "Hero briefcase got left on the backlot. Find it before the insert shot."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "pt:backlot",
+          "text": "Find the briefcase on the backlot street",
+          "say": [
+            [
+              "Julia (thinking)",
+              "Found it, behind the brownstone fronts."
+            ]
+          ]
+        },
+        {
+          "at": "f_prop_shop",
+          "text": "Return it to the prop shop",
+          "timer": 70
+        }
+      ],
+      "pay": 50,
+      "eff": {
+        "hustle": 1,
+        "reel": 1
+      },
+      "tip": 10,
+      "outro": "Continuity saved. Development people notice details, too."
+    },
+    {
+      "id": "walkies",
+      "title": "Walkie Batteries",
+      "who": "Key grip",
+      "giver": "f_commissary",
+      "brief": [
+        [
+          "Key grip",
+          "Half the crew's walkies are dying. Charged batteries are at the trailers."
+        ]
+      ],
+      "steps": [
+        {
+          "at": "pt:trailers",
+          "text": "Grab charged batteries from the trailers"
+        },
+        {
+          "at": "f_stage_5",
+          "text": "Drop them at Stage 5",
+          "timer": 60
+        }
+      ],
+      "pay": 40,
+      "eff": {
+        "hustle": 1,
+        "social": 3
+      },
+      "tip": 10,
+      "outro": "Grips trade favors in batteries. Now I have one banked."
+    },
+    {
+      "id": "gate",
+      "title": "Talent Arrival",
+      "who": "Guard",
+      "giver": "pt:gate",
+      "brief": [
+        [
+          "Guard",
+          "Guest star's car is at the gate. Walk her to the screening room?"
+        ]
+      ],
+      "steps": [
+        {
+          "at": "theater",
+          "text": "Walk the guest to the screening room"
+        }
+      ],
+      "pay": 40,
+      "eff": {
+        "social": 6,
+        "hustle": 1
+      },
+      "outro": "Two minutes of small talk with a working actor. Worth more than the pay."
+    },
+    {
+      "id": "copies",
+      "title": "Table Read Copies",
+      "who": "Writers' assistant",
+      "giver": "f_bookshop",
+      "brief": [
+        [
+          "Writers' assistant",
+          "The lot printer's jammed. The bookshop owner printed our scripts. Bring them to the production office?"
+        ]
+      ],
+      "steps": [
+        {
+          "at": "planner",
+          "text": "Carry the scripts to the production office",
+          "timer": 80
+        }
+      ],
+      "pay": 40,
+      "eff": {
+        "reel": 1,
+        "social": 3
+      },
+      "tip": 10,
+      "outro": "I read the cold open on the walk over. Development brain is always on."
+    },
+    {
+      "id": "package",
+      "title": "Neighbor's Package",
+      "who": "Leasing agent",
+      "giver": "rent",
+      "brief": [
+        [
+          "Leasing agent",
+          "Your neighbor's package came here by mistake. Drop it at Palm Court?"
+        ]
+      ],
+      "steps": [
+        {
+          "at": "room",
+          "text": "Drop the package at Palm Court Apartments"
+        }
+      ],
+      "pay": 0,
+      "eff": {
+        "kind": 2,
+        "mood": 4
+      },
+      "outro": "Kind costs nothing. Still counts."
+    }
+  ]
+}
